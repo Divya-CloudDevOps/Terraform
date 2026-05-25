@@ -7,8 +7,11 @@ sudo yum install git -y
 
 
 #-------java dependency for jenkins------------
+sudo rpm --import https://yum.corretto.aws/corretto.key
+sudo curl -L -o /etc/yum.repos.d/corretto.repo https://yum.corretto.aws/corretto.repo
 
-sudo yum install java-17-amazon-corretto.x86_64
+
+sudo yum install java-21-amazon-corretto -y
 
 
 #------------jenkins install-------------
